@@ -8,6 +8,7 @@ namespace GSULibrary.Models
         {
         }
 
-        public DbSet<GSUBook> Books { get; set; }
+        // Connects your C# model structure to the database table entity
+        public DbSet<GSUBook> Books { get; set; } = null!;
     }
 }
